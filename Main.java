@@ -23,7 +23,7 @@ public class Main {
         // the "pos" (position) variables track where we are in either array
         int leftPos = 0, rightPos = 0;
         // this feels a bit contrived and seems to be the incorrect number of loops. I think it works? time will tell
-        for(int i = start; i < end; end++){
+        for(int i = start; i < end; i++){
             // managing oob situations
             if(leftPos == leftTemp.length || rightPos == rightTemp.length){
                 if(leftPos == leftTemp.length){
