@@ -40,12 +40,3 @@ public class Main {
         }
     }
 }
-/* Wall of comments - This code does work, but the following explains how and why it works in order for things to make more sense.
-mergeSort method - This is simple. Set up the base case, calculate a midpoint, then make all the relevant method calls.
-merge method - I will be going by groups of lines for this.
-12-19 - Makes two temp arrays for the left and right sides of the range, then fills them out.
-20 - Since the left and right halves are already sorted by themselves, we just need to pick the next shortest element from either array, and the pos variables track where we're at.
-21 - You're supposed to use while loops and to have five loops in total, but here I never used a while loop and have only three loops. I went this way because it felt the most natural.
-22-31 - Compares the upcoming value from both arrays, then inserts the lower of the two and advances the array it was in.
-32-39 - This is a failsafe in the case we reach the end of either loop. The two loops I skipped were supposed to fulfill this purpose.
-*/
